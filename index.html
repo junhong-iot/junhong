@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>泉州君宏物联科技有限公司 | 医药现代化物流信息化解决方案</title>
+  <!-- 引入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 引入 Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- 引入 FontAwesome 图标 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans SC"', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            medblue: {
+              800: '#13315C',
+              900: '#0B2545',
+              950: '#071930',
+            },
+            medteal: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              200: '#99F6E4',
+              500: '#14B8A6',
+              600: '#0D9488',
+              700: '#0F766E',
+            }
+          },
+          boxShadow: {
+            'card': '0 4px 20px -2px rgba(11, 37, 69, 0.06)',
+            'float': '0 10px 24px -4px rgba(13, 148, 136, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #E2E8F0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: 'Noto Sans SC', 'Inter', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .glass-header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    @keyframes floatArrow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-arrow {
+      animation: floatArrow 1.4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex justify-center items-start sm:py-4 text-slate-800 antialiased">
+
+  <!-- 移动端小程序主容器 (桌面端居中模拟手机视口，移动端全屏自适应) -->
+  <div id="app-container" class="w-full max-w-[480px] min-h-screen sm:min-h-[860px] bg-slate-50 sm:rounded-[32px] sm:shadow-2xl sm:border sm:border-slate-200/80 overflow-hidden relative flex flex-col pb-24">
+
+    <!-- 顶部微信小程序原生风格导航栏 -->
+    <header class="sticky top-0 z-40 glass-header border-b border-slate-100 px-4 py-2.5 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <!-- 泉州君宏物联官方矢量 Logo (JH 君宏) -->
+        <div class="w-11 h-9 rounded-xl bg-white border border-slate-200/80 shadow-xs flex items-center justify-center p-0.5 shrink-0">
+          <svg viewBox="0 0 160 135" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="泉州君宏物联科技Logo">
+            <defs>
+              <linearGradient id="jhOrbitOuter" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#94A3B8"/>
+                <stop offset="50%" stop-color="#CBD5E1"/>
+                <stop offset="100%" stop-color="#D4AF37"/>
+              </linearGradient>
+              <linearGradient id="jhOrbitInner" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0D9488"/>
+                <stop offset="60%" stop-color="#5EEAD4"/>
+                <stop offset="100%" stop-color="#EAB308"/>
+              </linearGradient>
+            </defs>
+            <!-- 后半段环绕轨道 -->
+            <path d="M 38 42 C 12 62, 16 82, 48 80" fill="none" stroke="url(#jhOrbitOuter)" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M 108 18 C 142 12, 152 30, 128 52" fill="none" stroke="url(#jhOrbitInner)" stroke-width="3" stroke-linecap="round"/>
+            <!-- 几何 JH 字母 -->
+            <path d="M 55 20 H 71 V 55 C 71 70, 61 76, 48 76 C 37 76, 32 70, 32 61 V 56 H 46 V 60 C 46 64, 48 65, 51 65 C 55 65, 57 62, 57 55 V 26 C 57 22, 55 20, 55 20 Z" fill="#0B3C6D"/>
+            <path d="M 76 20 H 92 V 41 H 112 V 20 H 126 V 76 H 112 V 52 H 92 V 63 C 92 72, 86 76, 76 76 H 66 C 73 73, 76 69, 76 61 V 26 C 76 22, 76 20, 76 20 Z" fill="#0B3C6D"/>
+            <!-- 前半段立体交叉轨道 -->
+            <path d="M 16 74 C 30 92, 118 68, 142 26" fill="none" stroke="url(#jhOrbitOuter)" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M 20 71 C 36 86, 116 64, 138 25" fill="none" stroke="url(#jhOrbitInner)" stroke-width="2.4" stroke-linecap="round"/>
+            <!-- 底部 君宏 字样 -->
+            <text x="80" y="120" text-anchor="middle" fill="#0B3C6D" font-family="'Noto Sans SC', sans-serif" font-weight="900" font-size="36" letter-spacing="4">君宏</text>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-sm font-bold text-medblue-900 leading-tight">泉州君宏物联科技</h1>
+        </div>
+      </div>
+
+      <!-- 微信右上角胶囊按钮模拟 (分享给好友 + 顾问名片) -->
+      <div class="flex items-center bg-slate-100/90 border border-slate-200/90 rounded-full px-3 py-1 space-x-2.5">
+        <button onclick="openForwardGuideModal()" class="flex items-center space-x-1 text-xs font-semibold text-medblue-900 hover:text-medteal-600 transition" title="分享给好友">
+          <i class="fa-solid fa-share-nodes text-medteal-600"></i>
+          <span>分享给好友</span>
+        </button>
+        <span class="w-[1px] h-3.5 bg-slate-300"></span>
+        <button onclick="openWechatCardModal()" class="text-medblue-900 hover:text-medteal-600 transition" title="官方微信名片">
+          <i class="fa-brands fa-weixin text-sm text-emerald-600"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- 1. 品牌首屏与权威信任背书区 (Hero Section) -->
+    <section class="relative bg-gradient-to-br from-medblue-950 via-medblue-900 to-medteal-700 text-white px-5 pt-6 pb-8 overflow-hidden">
+      <!-- 背景科技感装饰光晕 -->
+      <div class="absolute -right-14 -top-14 w-52 h-52 rounded-full bg-medteal-500/20 blur-2xl pointer-events-none"></div>
+      <div class="absolute -left-10 bottom-0 w-44 h-44 rounded-full bg-sky-400/10 blur-xl pointer-events-none"></div>
+
+      <!-- 权威标签 -->
+      <div class="inline-flex items-center space-x-1.5 bg-white/10 border border-white/15 rounded-full px-3 py-1 mb-3.5">
+        <span class="w-2 h-2 rounded-full bg-medteal-500 animate-pulse"></span>
+        <span class="text-[11px] font-medium text-medteal-100">深耕全国及海南区域 · 一站式GSP合规与智慧仓储落地服务</span>
+      </div>
+
+      <!-- 主标题与标语 -->
+      <h2 class="text-[22px] font-bold leading-snug tracking-tight mb-1">
+        泉州君宏物联科技有限公司
+      </h2>
+      <p class="text-[11px] text-slate-300 font-normal tracking-wider uppercase mb-3">
+        Quanzhou Junhong IoT Technology Co., Ltd
+      </p>
+      <div class="text-sm font-semibold text-medteal-200 mb-2">
+        助力医药企业数字化转型 · 医药现代化物流信息化解决方案
+      </div>
+      <p class="text-xs text-slate-200/90 leading-relaxed mb-5">
+        秉持<span class="text-white font-semibold underline decoration-medteal-500 underline-offset-4">“合规为基础、实用为核心、落地为目标”</span>，围绕阴凉库、常温库、冷链库区提供仓库规划、智能设备集成、信息化系统及GSP认证验收全流程交钥匙服务。
+      </p>
+
+      <!-- 核心关键信任指标看板 -->
+      <div class="grid grid-cols-4 gap-2 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-3 mb-5 text-center">
+        <div>
+          <div class="text-lg font-bold text-medteal-200">50<span class="text-xs">+</span></div>
+          <div class="text-[10px] text-slate-200 mt-0.5">医药标杆客户</div>
+        </div>
+        <div class="border-l border-white/10">
+          <div class="text-lg font-bold text-white">8<span class="text-xs">大</span></div>
+          <div class="text-[10px] text-slate-200 mt-0.5">全维度验证</div>
+        </div>
+        <div class="border-l border-white/10">
+          <div class="text-lg font-bold text-white">3<span class="text-xs">大</span></div>
+          <div class="text-[10px] text-slate-200 mt-0.5">数智化架构</div>
+        </div>
+        <div class="border-l border-white/10">
+          <div class="text-lg font-bold text-amber-300">100<span class="text-xs">%</span></div>
+          <div class="text-[10px] text-slate-200 mt-0.5">贴合新版GSP</div>
+        </div>
+      </div>
+
+      <!-- 首屏面向客户核心行动按钮 -->
+      <div class="grid grid-cols-2 gap-2.5">
+        <button onclick="scrollToSection('consult-section')" class="bg-gradient-to-r from-medteal-500 to-medteal-600 hover:from-medteal-600 hover:to-medteal-700 text-white font-semibold text-xs py-3 px-3 rounded-xl shadow-float flex items-center justify-center space-x-1.5 transition active:scale-[0.98]">
+          <i class="fa-solid fa-clipboard-check"></i>
+          <span>免费定制仓储升级方案</span>
+        </button>
+        <a href="tel:13711100537" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-xs py-3 px-3 rounded-xl flex items-center justify-center space-x-1.5 transition active:scale-[0.98]">
+          <i class="fa-solid fa-phone-volume text-medteal-200"></i>
+          <span>致电技术专家咨询</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 快捷导航锚点栏 -->
+    <nav class="sticky top-[57px] z-30 bg-white border-b border-slate-100 px-3 py-2.5 shadow-sm">
+      <div class="flex items-center justify-between space-x-1 overflow-x-auto no-scrollbar">
+        <button onclick="switchMainTab('services')" id="tab-btn-services" class="nav-pill active flex-1 whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-semibold bg-medblue-900 text-white transition">
+          一站式服务
+        </button>
+        <button onclick="switchMainTab('arch')" id="tab-btn-arch" class="nav-pill flex-1 whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+          三大架构
+        </button>
+        <button onclick="switchMainTab('storage')" id="tab-btn-storage" class="nav-pill flex-1 whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+          储运与AGV
+        </button>
+        <button onclick="switchMainTab('verify')" id="tab-btn-verify" class="nav-pill flex-1 whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+          8大验证
+        </button>
+        <button onclick="switchMainTab('clients')" id="tab-btn-clients" class="nav-pill flex-1 whitespace-nowrap px-2.5 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+          57家案例
+        </button>
+      </div>
+    </nav>
+
+    <!-- 主体内容区 -->
+    <main class="px-4 pt-4 space-y-5 flex-1">
+
+      <!-- 模块 1：企业简介与核心业务（6大一站式服务体系，支持点击展开详情） -->
+      <section id="sec-services" class="space-y-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-medteal-700 bg-medteal-50 px-2.5 py-1 rounded-lg">
+              <i class="fa-solid fa-building-shield mr-1"></i>关于君宏物联
+            </span>
+            <span class="text-[11px] text-slate-400">因为专注 · 所以专业</span>
+          </div>
+          <h3 class="text-base font-bold text-medblue-900 mb-2">
+            助力医药企业数字化转型
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            泉州君宏物联科技有限公司专注于医药现代物流智慧仓储建设、合规体系搭建与供应链数字化升级。核心团队全程参与多地区新版药品现代物流标准化库区升级项目，熟悉国家及海南省最新监管政策与验收细则，实现药品<strong class="text-medblue-900">入库、存储、养护、盘点、出库、追溯</strong>全流程自动化、可视化、可溯源。
+          </p>
+          <div class="grid grid-cols-2 gap-2 pt-2.5 border-t border-slate-100 text-[11px]">
+            <div class="bg-slate-50 rounded-lg px-2.5 py-1.5 text-slate-700">
+              <span class="text-medteal-600 font-bold">核心价值观：</span>专注 | 专业 | 诚信 | 共赢
+            </div>
+            <div class="bg-slate-50 rounded-lg px-2.5 py-1.5 text-slate-700">
+              <span class="text-medteal-600 font-bold">服务宗旨：</span>系统即服务，让用户成功
+            </div>
+          </div>
+        </div>
+
+        <!-- 六大一站式服务体系手风琴列表 -->
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h3 class="text-base font-bold text-medblue-900">六大核心一站式服务体系</h3>
+              <p class="text-[11px] text-slate-500">点击展开查看全生命周期落地方案详情</p>
+            </div>
+            <i class="fa-solid fa-cubes-stacked text-medteal-600 text-lg"></i>
+          </div>
+          <div id="services-accordion" class="space-y-2">
+            <!-- JS 动态渲染 6 大服务手风琴 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 2：三大数智化技术架构（Tab切换互动） -->
+      <section id="sec-arch" class="space-y-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h3 class="text-base font-bold text-medblue-900">三大数智化技术架构</h3>
+              <p class="text-[11px] text-slate-500">软硬件深度融合，打造医药供应链一体化中枢</p>
+            </div>
+            <i class="fa-solid fa-network-wired text-medteal-600 text-lg"></i>
+          </div>
+
+          <!-- 架构 Tab 切换 -->
+          <div class="grid grid-cols-3 gap-1.5 bg-slate-100 p-1 rounded-xl mb-3.5">
+            <button onclick="selectArch('system')" id="arch-btn-system" class="arch-tab py-2 rounded-lg text-xs font-bold bg-medblue-900 text-white shadow-sm transition">
+              01 系统架构
+            </button>
+            <button onclick="selectArch('app')" id="arch-btn-app" class="arch-tab py-2 rounded-lg text-xs font-medium text-slate-600 transition">
+              02 应用架构
+            </button>
+            <button onclick="selectArch('network')" id="arch-btn-network" class="arch-tab py-2 rounded-lg text-xs font-medium text-slate-600 transition">
+              03 网络架构
+            </button>
+          </div>
+
+          <!-- 架构动态展示内容 -->
+          <div id="arch-content-panel" class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70">
+            <!-- JS 动态填充 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 3：现代物流储存方式、WCS硬件集成与AGV应用场景 -->
+      <section id="sec-storage" class="space-y-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h3 class="text-base font-bold text-medblue-900">现代物流储存方式与作业模式</h3>
+              <p class="text-[11px] text-slate-500">适配整件密集存储与多SKU高频拆零分拣</p>
+            </div>
+            <i class="fa-solid fa-warehouse text-medteal-600 text-lg"></i>
+          </div>
+
+          <!-- 5大储运模式横向 Tab -->
+          <div class="flex space-x-2 overflow-x-auto no-scrollbar pb-2 mb-3">
+            <button onclick="selectStorageMode(0)" class="storage-chip active shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold bg-medblue-900 text-white transition">堆垛机立库</button>
+            <button onclick="selectStorageMode(1)" class="storage-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-600 transition">四向车立库</button>
+            <button onclick="selectStorageMode(2)" class="storage-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-600 transition">高架库</button>
+            <button onclick="selectStorageMode(3)" class="storage-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-600 transition">平面库</button>
+            <button onclick="selectStorageMode(4)" class="storage-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-600 transition">零货作业模式</button>
+          </div>
+
+          <!-- 储运模式详细卡片 -->
+          <div id="storage-detail-card" class="bg-gradient-to-br from-medteal-50/70 to-white rounded-xl p-3.5 border border-medteal-100">
+            <!-- JS 动态渲染 -->
+          </div>
+
+          <!-- WCS 硬件高度集成化矩阵 -->
+          <div class="mt-4 pt-3.5 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2.5">
+              <span class="text-xs font-bold text-medblue-900">WCS 硬件高度集成化调度矩阵</span>
+              <span class="text-[10px] text-medteal-700 font-medium">统一通讯协议 · 协同运作</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 text-center">
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-layer-group text-medblue-800 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">四向车立库</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-building-columns text-medblue-800 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">堆垛立库</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-lightbulb text-amber-500 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">电子标签</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-barcode text-slate-700 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">手持RF</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-elevator text-medteal-600 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">升降机</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-conveyor-belt-boxes text-medteal-600 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">输送线</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-robot text-medteal-600 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">AGV小车</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                <i class="fa-solid fa-truck-ramp-box text-medteal-600 text-sm mb-1"></i>
+                <div class="text-[11px] font-semibold text-slate-800">AGV叉车</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AGV 叉车与 AGV 小车 6 大典型应用场景 -->
+          <div class="mt-4 pt-3.5 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2.5">
+              <span class="text-xs font-bold text-medblue-900">AGV 机器人全场景自动化应用</span>
+              <span class="text-[10px] text-slate-500">跨楼层·窄通道·货到人</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="bg-medblue-900/5 rounded-xl p-3 border border-medblue-900/10">
+                <div class="text-xs font-bold text-medblue-900 mb-2 flex items-center space-x-1.5">
+                  <i class="fa-solid fa-truck-ramp-box text-medteal-600"></i>
+                  <span>AGV 叉车六大场景</span>
+                </div>
+                <ul class="space-y-1 text-[11px] text-slate-700">
+                  <li>• 待验区自动取货入库</li>
+                  <li>• 存储区自动取货出库</li>
+                  <li>• 高位货架自动出入库</li>
+                  <li>• 自动进电梯跨层取放货</li>
+                  <li>• 与自动化立体库无缝对接</li>
+                  <li>• 与动力输送线自动对接</li>
+                </ul>
+              </div>
+              <div class="bg-medteal-50/70 rounded-xl p-3 border border-medteal-200/60">
+                <div class="text-xs font-bold text-medteal-700 mb-2 flex items-center space-x-1.5">
+                  <i class="fa-solid fa-robot text-medblue-800"></i>
+                  <span>AGV 小车六大场景</span>
+                </div>
+                <ul class="space-y-1 text-[11px] text-slate-700">
+                  <li>• 待验区柔性搬运入库</li>
+                  <li>• 存储区自动搬运出库</li>
+                  <li>• 多车集群连续接力作业</li>
+                  <li>• 自动进电梯跨楼层配送</li>
+                  <li>• 与立体库出入口对接</li>
+                  <li>• 零货“货到人”智能分拣</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 4：8大专业验证体系 -->
+      <section id="sec-verify" class="space-y-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-start justify-between mb-3">
+            <div>
+              <span class="inline-block text-[10px] font-bold text-medteal-700 bg-medteal-50 border border-medteal-200 px-2 py-0.5 rounded mb-1">
+                合规验真 · 降低飞检风险
+              </span>
+              <h3 class="text-base font-bold text-medblue-900">完善的八大专业验证体系</h3>
+            </div>
+            <div class="w-9 h-9 rounded-xl bg-medblue-900/5 text-medblue-900 flex items-center justify-center">
+              <i class="fa-solid fa-shield-check text-lg"></i>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-600 leading-relaxed mb-3.5 bg-slate-50 p-2.5 rounded-xl border-l-4 border-medteal-600">
+            专业验证顾问团队提供<strong>使用前验证、定期验证及停用超期验证</strong>全套支持，起草验证方案、协助审核报告并支持偏差调查，确保系统与设备数据交互流畅准确。
+          </p>
+
+          <!-- 8大验证体系网格 -->
+          <div class="grid grid-cols-2 gap-2">
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-900 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">01</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">ERP系统验证</div>
+                <div class="text-[10px] text-slate-500">经营全过程质量管控</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-900 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">02</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">WMS系统验证</div>
+                <div class="text-[10px] text-slate-500">作业全流程与异常处置</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-900 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">03</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">TMS系统验证</div>
+                <div class="text-[10px] text-slate-500">实时定位与运输轨迹回传</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medteal-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">04</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">三大系统数据一致性</div>
+                <div class="text-[10px] text-slate-500">ERP/WMS/TMS实时同步</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-800 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">05</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">自动化输送线验证</div>
+                <div class="text-[10px] text-slate-500">传输速率及防侧翻撞箱</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-800 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">06</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">AGV机器人验证</div>
+                <div class="text-[10px] text-slate-500">安全防护与运行节拍能力</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medblue-800 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">07</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">仓储作业效率验证</div>
+                <div class="text-[10px] text-slate-500">作业准确率与节拍效率</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-start space-x-2">
+              <span class="w-5 h-5 rounded-md bg-medteal-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">08</span>
+              <div>
+                <div class="text-xs font-bold text-slate-800">温湿度监测系统验证</div>
+                <div class="text-[10px] text-slate-500">储运温湿度及冷链设备验证</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 5：57家医药行业标杆合作伙伴名录（支持行业标签筛选与关键词实时搜索） -->
+      <section id="sec-clients" class="space-y-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="text-base font-bold text-medblue-900">医药行业标杆客户与合作伙伴</h3>
+              <p class="text-[11px] text-slate-500">深耕海南自贸港及全国，累计服务 57 家知名医药与医疗机构</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-medteal-50 text-medteal-700 text-xs font-bold shrink-0">57 家案例</span>
+          </div>
+
+          <!-- 行业标签筛选 -->
+          <div class="flex space-x-1.5 overflow-x-auto no-scrollbar pb-2 mb-2.5">
+            <button onclick="setClientCategory('all')" id="cat-btn-all" class="cat-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-medblue-900 text-white transition">全部 (57)</button>
+            <button onclick="setClientCategory('pharma')" id="cat-btn-pharma" class="cat-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium bg-slate-100 text-slate-600 transition">知名药业/制药</button>
+            <button onclick="setClientCategory('hospital')" id="cat-btn-hospital" class="cat-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium bg-slate-100 text-slate-600 transition">医院/药械/生物</button>
+            <button onclick="setClientCategory('supply')" id="cat-btn-supply" class="cat-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium bg-slate-100 text-slate-600 transition">医药流通/供应链</button>
+          </div>
+
+          <!-- 搜索框 -->
+          <div class="relative mb-3">
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input type="text" id="client-search-input" oninput="filterClients()" placeholder="输入医药企业名称搜索（如：博鳌、华北制药、宏济堂、人福...）" class="w-full bg-slate-50 border border-slate-200 rounded-xl pl-8 pr-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-medteal-600 focus:bg-white transition" />
+          </div>
+
+          <!-- 客户名录网格 -->
+          <div id="client-list-grid" class="grid grid-cols-2 gap-2 max-h-[310px] overflow-y-auto pr-0.5">
+            <!-- JS 动态渲染 57 家客户 -->
+          </div>
+          <div class="mt-2.5 text-center">
+            <button id="toggle-clients-btn" onclick="toggleShowAllClients()" class="text-xs font-semibold text-medteal-700 hover:text-medteal-800 py-1.5 px-3 rounded-lg bg-medteal-50/80">
+              展开查看全部 57 家合作客户名录 <i class="fa-solid fa-chevron-down ml-1 text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 6：仓库合规升级与方案定制评估工具 -->
+      <section id="consult-section" class="bg-gradient-to-br from-white to-medteal-50/50 rounded-2xl p-4 shadow-card border border-medteal-200/80">
+        <div class="flex items-center space-x-2 mb-1">
+          <span class="w-6 h-6 rounded-lg bg-medblue-900 text-white flex items-center justify-center text-xs">
+            <i class="fa-solid fa-sliders"></i>
+          </span>
+          <h3 class="text-base font-bold text-medblue-900">仓库合规升级与方案定制评估</h3>
+        </div>
+        <p class="text-[11px] text-slate-500 mb-3.5">请选择贵司的业态类型、库区属性与核心诉求，获取专属配置建议</p>
+
+        <form id="lead-form" onsubmit="handleLeadSubmit(event)" class="space-y-3.5">
+          <!-- 1. 企业类型 -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1.5">1. 企业类型</label>
+            <div class="grid grid-cols-3 gap-1.5" id="biz-type-group">
+              <button type="button" onclick="selectOption(this, 'bizType', '医药批发')" class="opt-btn active py-2 px-1.5 rounded-xl text-[11px] font-semibold bg-medblue-900 text-white border border-medblue-900">医药批发</button>
+              <button type="button" onclick="selectOption(this, 'bizType', '连锁总部')" class="opt-btn py-2 px-1.5 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">连锁总部</button>
+              <button type="button" onclick="selectOption(this, 'bizType', '医药生产')" class="opt-btn py-2 px-1.5 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">医药生产</button>
+              <button type="button" onclick="selectOption(this, 'bizType', '第三方医药物流3PL')" class="opt-btn py-2 px-1.5 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">医药物流3PL</button>
+              <button type="button" onclick="selectOption(this, 'bizType', '医院及医药电商')" class="opt-btn col-span-2 py-2 px-1.5 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">医院及医药电商</button>
+            </div>
+          </div>
+
+          <!-- 2. 库区类型 (支持多选) -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1.5">2. 涉及库区类型（可多选）</label>
+            <div class="grid grid-cols-3 gap-1.5" id="zone-type-group">
+              <button type="button" onclick="toggleZoneOption(this, '阴凉库')" class="zone-btn active py-2 px-2 rounded-xl text-[11px] font-semibold bg-medteal-600 text-white border border-medteal-600">✓ 阴凉库</button>
+              <button type="button" onclick="toggleZoneOption(this, '常温库')" class="zone-btn py-2 px-2 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">常温库</button>
+              <button type="button" onclick="toggleZoneOption(this, '冷链库')" class="zone-btn py-2 px-2 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200">冷链库</button>
+            </div>
+          </div>
+
+          <!-- 3. 核心诉求 -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1.5">3. 核心建设/改造诉求</label>
+            <div class="grid grid-cols-2 gap-1.5" id="need-type-group">
+              <button type="button" onclick="selectOption(this, 'needType', '新版GSP与现代物流验收')" class="opt-btn active py-2 px-2 rounded-xl text-[11px] font-semibold bg-medblue-900 text-white border border-medblue-900 text-left">✓ 新版GSP与现代物流验收</button>
+              <button type="button" onclick="selectOption(this, 'needType', '立库/AGV自动化升级')" class="opt-btn py-2 px-2 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200 text-left">✓ 立库/AGV自动化升级</button>
+              <button type="button" onclick="selectOption(this, 'needType', 'WMS/WCS/TMS系统集成')" class="opt-btn py-2 px-2 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200 text-left">✓ WMS/WCS/TMS系统集成</button>
+              <button type="button" onclick="selectOption(this, 'needType', '验证与合规咨询')" class="opt-btn py-2 px-2 rounded-xl text-[11px] font-medium bg-white text-slate-600 border border-slate-200 text-left">✓ 验证与合规咨询</button>
+            </div>
+          </div>
+
+          <!-- 4. 客户联系方式 -->
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-700 mb-1">企业名称（选填）</label>
+              <input type="text" id="input-company" placeholder="如：海南某某医药" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-medteal-600" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-700 mb-1">联系电话 / 微信（选填）</label>
+              <input type="tel" id="input-phone" placeholder="方便工程师回访" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-medteal-600" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-medblue-900 to-medteal-600 hover:from-medblue-950 hover:to-medteal-700 text-white font-bold text-xs py-3 rounded-xl shadow-float transition flex items-center justify-center space-x-2">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>生成专属初步配置建议</span>
+          </button>
+        </form>
+
+        <!-- 生成后的初步配置建议结果框 -->
+        <div id="diagnosis-result" class="hidden mt-3.5 bg-white rounded-xl p-3.5 border border-medteal-500/40 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-medteal-700"><i class="fa-solid fa-circle-check mr-1"></i>专属智慧仓配初步配置建议</span>
+            <button onclick="copyDiagnosisSummary()" class="text-[11px] bg-medteal-50 text-medteal-700 px-2.5 py-0.5 rounded-md font-semibold">复制需求发微信</button>
+          </div>
+          <p id="diagnosis-text" class="text-xs text-slate-600 leading-relaxed mb-3"></p>
+          <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-100">
+            <a href="tel:13711100537" class="bg-medblue-900 text-white text-xs font-semibold py-2 rounded-lg flex items-center justify-center space-x-1.5">
+              <i class="fa-solid fa-phone"></i>
+              <span>拨打 13711100537</span>
+            </a>
+            <button onclick="copyDiagnosisSummary()" class="bg-medteal-600 text-white text-xs font-semibold py-2 rounded-lg flex items-center justify-center space-x-1.5">
+              <i class="fa-brands fa-weixin"></i>
+              <span>复制需求发微信沟通</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 模块 7：官方联系名片底栏 -->
+      <footer class="bg-medblue-950 text-slate-300 rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+          <div class="flex items-center space-x-2.5">
+            <!-- 底部官方白色底板矢量 Logo -->
+            <div class="w-12 h-10 rounded-xl bg-white p-1 flex items-center justify-center shrink-0 shadow-sm">
+              <svg viewBox="0 0 160 135" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="泉州君宏物联科技Logo">
+                <path d="M 38 42 C 12 62, 16 82, 48 80" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 108 18 C 142 12, 152 30, 128 52" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 55 20 H 71 V 55 C 71 70, 61 76, 48 76 C 37 76, 32 70, 32 61 V 56 H 46 V 60 C 46 64, 48 65, 51 65 C 55 65, 57 62, 57 55 V 26 C 57 22, 55 20, 55 20 Z" fill="#0B3C6D"/>
+                <path d="M 76 20 H 92 V 41 H 112 V 20 H 126 V 76 H 112 V 52 H 92 V 63 C 92 72, 86 76, 76 76 H 66 C 73 73, 76 69, 76 61 V 26 C 76 22, 76 20, 76 20 Z" fill="#0B3C6D"/>
+                <path d="M 16 74 C 30 92, 118 68, 142 26" fill="none" stroke="#CBD5E1" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M 20 71 C 36 86, 116 64, 138 25" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="80" y="120" text-anchor="middle" fill="#0B3C6D" font-family="'Noto Sans SC', sans-serif" font-weight="900" font-size="36" letter-spacing="4">君宏</text>
+              </svg>
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white">泉州君宏物联科技有限公司</div>
+              <div class="text-[11px] text-medteal-200">Quanzhou Junhong IoT Technology Co., Ltd</div>
+            </div>
+          </div>
+          <button onclick="openWechatCardModal()" class="bg-white/10 border border-white/15 text-medteal-200 text-[11px] font-semibold px-2.5 py-1.5 rounded-xl flex items-center space-x-1">
+            <i class="fa-solid fa-qrcode"></i>
+            <span>微信名片</span>
+          </button>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400"><i class="fa-solid fa-phone-volume text-medteal-500 w-4 mr-1"></i>联系电话/微信：</span>
+            <div class="flex items-center space-x-2">
+              <a href="tel:13711100537" class="text-white font-bold underline decoration-medteal-500">13711100537</a>
+              <button onclick="copyText('13711100537', '联系电话/微信 13711100537 已复制')" class="text-[10px] bg-slate-800 hover:bg-slate-700 px-2 py-0.5 rounded text-slate-200">复制微信号</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400"><i class="fa-solid fa-envelope text-medteal-500 w-4 mr-1"></i>电子邮箱：</span>
+            <div class="flex items-center space-x-2">
+              <span class="text-slate-200">397298669@qq.com</span>
+              <button onclick="copyText('397298669@qq.com', '电子邮箱已复制')" class="text-[10px] bg-slate-800 hover:bg-slate-700 px-2 py-0.5 rounded text-slate-200">复制</button>
+            </div>
+          </div>
+          <div class="flex items-start justify-between">
+            <span class="text-slate-400 shrink-0"><i class="fa-solid fa-location-dot text-medteal-500 w-4 mr-1"></i>公司地址：</span>
+            <span class="text-slate-200 text-right">福建省石狮市琼林中路2号301室</span>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+
+    <!-- 底部固定小程序导航栏 -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-4 py-2.5 flex items-center justify-between space-x-2.5 shadow-lg">
+      <a href="tel:13711100537" class="flex-1 bg-slate-100 hover:bg-slate-200 text-medblue-900 font-bold text-xs py-2.5 rounded-xl flex items-center justify-center space-x-1.5 transition">
+        <i class="fa-solid fa-phone text-medteal-600"></i>
+        <span>一键拨号</span>
+      </a>
+      <button onclick="openWechatCardModal()" class="flex-1 bg-medteal-50 hover:bg-medteal-100 text-medteal-700 border border-medteal-200 font-bold text-xs py-2.5 rounded-xl flex items-center justify-center space-x-1.5 transition">
+        <i class="fa-brands fa-weixin text-sm"></i>
+        <span>微信咨询</span>
+      </button>
+      <button onclick="openForwardGuideModal()" class="flex-[1.2] bg-gradient-to-r from-medblue-900 to-medteal-600 text-white font-bold text-xs py-2.5 rounded-xl shadow-float flex items-center justify-center space-x-1.5 transition active:scale-95">
+        <i class="fa-solid fa-share-nodes"></i>
+        <span>分享给好友</span>
+      </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 弹窗 1：微信右上角「•••」转发引导提示层 & 链接复制 -->
+    <!-- ========================================== -->
+    <div id="forward-guide-modal" onclick="closeForwardGuideModal()" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex flex-col justify-between p-5">
+      <!-- 顶部指向微信右上角「•••」的引导指示 -->
+      <div class="flex flex-col items-end pr-2 pt-1 text-white" onclick="event.stopPropagation()">
+        <div class="animate-float-arrow text-medteal-200 text-2xl mb-1 pr-3">
+          <i class="fa-solid fa-arrow-up-long"></i>
+        </div>
+        <div class="bg-white/15 border border-white/25 backdrop-blur-md rounded-2xl p-4 max-w-[290px] text-right shadow-xl">
+          <div class="text-sm font-bold text-white mb-1">
+            点击右上角 <span class="inline-block bg-white/20 px-2 py-0.5 rounded-md mx-0.5">•••</span> 转发给好友
+          </div>
+          <p class="text-xs text-slate-200 leading-relaxed">
+            可将「泉州君宏物联科技有限公司」官方微官网直接发送给微信好友、项目负责人或企业微信群。
+          </p>
+        </div>
+      </div>
+
+      <!-- 底部页面链接一键复制卡片 -->
+      <div class="bg-white w-full max-w-[440px] mx-auto rounded-3xl p-5 shadow-2xl" onclick="event.stopPropagation()">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center space-x-2.5">
+            <div class="w-10 h-9 rounded-xl bg-slate-50 border border-slate-200/80 p-0.5 flex items-center justify-center shrink-0">
+              <svg viewBox="0 0 160 135" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 38 42 C 12 62, 16 82, 48 80" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 108 18 C 142 12, 152 30, 128 52" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 55 20 H 71 V 55 C 71 70, 61 76, 48 76 C 37 76, 32 70, 32 61 V 56 H 46 V 60 C 46 64, 48 65, 51 65 C 55 65, 57 62, 57 55 V 26 C 57 22, 55 20, 55 20 Z" fill="#0B3C6D"/>
+                <path d="M 76 20 H 92 V 41 H 112 V 20 H 126 V 76 H 112 V 52 H 92 V 63 C 92 72, 86 76, 76 76 H 66 C 73 73, 76 69, 76 61 V 26 C 76 22, 76 20, 76 20 Z" fill="#0B3C6D"/>
+                <path d="M 16 74 C 30 92, 118 68, 142 26" fill="none" stroke="#CBD5E1" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M 20 71 C 36 86, 116 64, 138 25" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="80" y="120" text-anchor="middle" fill="#0B3C6D" font-family="'Noto Sans SC', sans-serif" font-weight="900" font-size="36" letter-spacing="4">君宏</text>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-sm font-bold text-medblue-900">泉州君宏物联科技有限公司</h4>
+              <p class="text-[10px] text-slate-500">医药现代化物流信息化解决方案</p>
+            </div>
+          </div>
+          <button onclick="closeForwardGuideModal()" class="w-7 h-7 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center">
+            <i class="fa-solid fa-xmark text-xs"></i>
+          </button>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 mb-3.5 text-[11px] text-slate-600 truncate" id="share-url-preview">
+          <!-- JS 自动填入当前链接 -->
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button onclick="copyOfficialLink()" class="bg-medblue-900 hover:bg-medblue-950 text-white font-bold text-xs py-3 rounded-xl flex items-center justify-center space-x-1.5">
+            <i class="fa-solid fa-link"></i>
+            <span>一键复制页面链接</span>
+          </button>
+          <button onclick="closeForwardGuideModal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs py-3 rounded-xl">
+            我知道了
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 弹窗 2：官方微信联系名片 -->
+    <!-- ========================================== -->
+    <div id="wechat-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="bg-white w-full max-w-[340px] rounded-3xl p-5 text-center shadow-2xl relative">
+        <button onclick="closeWechatCardModal()" class="absolute right-4 top-4 w-7 h-7 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center">
+          <i class="fa-solid fa-xmark text-xs"></i>
+        </button>
+
+        <!-- 官方矢量 Logo -->
+        <div class="w-16 h-14 rounded-2xl bg-slate-50 border border-slate-200/80 p-1 flex items-center justify-center mx-auto mb-2.5 shadow-sm">
+          <svg viewBox="0 0 160 135" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 38 42 C 12 62, 16 82, 48 80" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M 108 18 C 142 12, 152 30, 128 52" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 55 20 H 71 V 55 C 71 70, 61 76, 48 76 C 37 76, 32 70, 32 61 V 56 H 46 V 60 C 46 64, 48 65, 51 65 C 55 65, 57 62, 57 55 V 26 C 57 22, 55 20, 55 20 Z" fill="#0B3C6D"/>
+            <path d="M 76 20 H 92 V 41 H 112 V 20 H 126 V 76 H 112 V 52 H 92 V 63 C 92 72, 86 76, 76 76 H 66 C 73 73, 76 69, 76 61 V 26 C 76 22, 76 20, 76 20 Z" fill="#0B3C6D"/>
+            <path d="M 16 74 C 30 92, 118 68, 142 26" fill="none" stroke="#CBD5E1" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M 20 71 C 36 86, 116 64, 138 25" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round"/>
+            <text x="80" y="120" text-anchor="middle" fill="#0B3C6D" font-family="'Noto Sans SC', sans-serif" font-weight="900" font-size="36" letter-spacing="4">君宏</text>
+          </svg>
+        </div>
+        <h4 class="text-base font-bold text-medblue-900">泉州君宏物联科技有限公司</h4>
+        <p class="text-xs text-medteal-700 font-medium mb-4">医药现代物流规划 · GSP认证 · 系统集成</p>
+
+        <!-- 官方微信二维码卡片 -->
+        <div class="bg-medteal-50/70 border-2 border-medteal-500/30 rounded-2xl p-4 mb-4 mx-auto w-52">
+          <div class="bg-white p-2.5 rounded-xl shadow-inner">
+            <svg viewBox="0 0 120 120" class="w-full h-full text-emerald-700 fill-current">
+              <rect x="8" y="8" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="6"/>
+              <rect x="16" y="16" width="14" height="14" rx="2"/>
+              <rect x="82" y="8" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="6"/>
+              <rect x="90" y="16" width="14" height="14" rx="2"/>
+              <rect x="8" y="82" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="6"/>
+              <rect x="16" y="90" width="14" height="14" rx="2"/>
+              <rect x="48" y="10" width="10" height="10"/>
+              <rect x="64" y="18" width="10" height="18"/>
+              <rect x="10" y="48" width="18" height="10"/>
+              <rect x="34" y="48" width="10" height="24"/>
+              <rect x="76" y="48" width="16" height="10"/>
+              <rect x="98" y="54" width="12" height="20"/>
+              <rect x="48" y="82" width="12" height="28"/>
+              <rect x="68" y="82" width="20" height="12"/>
+              <rect x="94" y="88" width="16" height="22"/>
+              <rect x="46" y="46" width="28" height="28" rx="6" fill="#0D9488"/>
+              <circle cx="56" cy="58" r="3" fill="#ffffff"/>
+              <circle cx="64" cy="58" r="3" fill="#ffffff"/>
+            </svg>
+          </div>
+          <div class="text-[11px] font-semibold text-medblue-900 mt-2">
+            联系电话/微信：13711100537
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="copyText('13711100537', '联系电话/微信 13711100537 已复制，请在微信中搜索添加')" class="bg-medteal-600 text-white font-bold text-xs py-2.5 rounded-xl">
+            复制微信号添加
+          </button>
+          <a href="tel:13711100537" class="bg-medblue-900 text-white font-bold text-xs py-2.5 rounded-xl flex items-center justify-center">
+            一键拨打电话
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 全局轻量提示 Toast -->
+    <div id="toast-box" class="hidden fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-medblue-950/95 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-xl flex items-center space-x-2 whitespace-nowrap">
+      <i class="fa-solid fa-circle-check text-medteal-500"></i>
+      <span id="toast-msg">操作成功</span>
+    </div>
+
+  </div>
+
+  <!-- 核心交互逻辑脚本 -->
+  <script>
+    // 1. 六大一站式服务体系数据（基于画册第13-17页）
+    const serviceItems = [
+      {
+        num: '01',
+        title: '仓库规划服务',
+        subtitle: '库容最大化 · 物流运转效率最优',
+        detail: '通过物流技术、信息技术、成本控制、仓库组织结构一体化策略，对仓储货物的收发、储存等活动进行科学布局规划，使仓库库容最大化，显著提升货物流转速度并降低流通费用。'
+      },
+      {
+        num: '02',
+        title: '设备选型服务（三阶段科学选型）',
+        subtitle: '技术先行 · 经济合理 · 作业适用',
+        detail: '严格遵循“全面规划、总体设计、试点先行、分步实施”原则，分三阶段推进：①市场信息收集和预选；②初步选定设备型号与供货单位（评估效率、性能、信誉及口碑）；③实地深入考察并由多部门共同评价决策。'
+      },
+      {
+        num: '03',
+        title: '作业流程规划服务',
+        subtitle: '部门对接 · 人力协调 · 路径与时间优化',
+        detail: '围绕“部门对接、人力协调、路径规划、时间安排、人员培训”五大维度梳理仓储作业流程，减少冗余搬运环节，实现商品径直前进、避免往返布局，缩短作业周期。'
+      },
+      {
+        num: '04',
+        title: '信息系统集成服务',
+        subtitle: '硬件 · 数据 · 软件 · 技术管理 · 组织集成',
+        detail: '将分散的自动化设备、业务功能与数据信息集成至统一协调的架构中，解决异构软件互联、减少数据冗余、保障信息安全保密，让复杂信息系统简单化、高效化。'
+      },
+      {
+        num: '05',
+        title: '计算机化系统与设备验证服务',
+        subtitle: '使用前验证 · 定期验证 · 停用超期验证',
+        detail: '提供全套验证计划制定、方案起草、报告审核及偏差调查支持，覆盖 ERP/WMS/TMS 系统与现代物流相适性验证、储运温湿度监测系统验证及冷藏运输设施设备验证。'
+      },
+      {
+        num: '06',
+        title: 'GSP 认证咨询服务',
+        subtitle: '提高许可检查通过率 · 降低飞检风险',
+        detail: '资深认证顾问团队精通医药领域最新法律法规，构建医药全生命周期核心环节合规体系，帮助企业排查违规经营风险，顺利通过药监许可检查与现代物流专项验收。'
+      }
+    ];
+
+    // 2. 三大数智化技术架构数据（基于画册第4-5页）
+    const archData = {
+      system: {
+        title: '系统架构 · 软硬件一体化协同中枢',
+        desc: '以“一体化”为核心，打通上层企业管理软件与底层智能自动化硬件，实现订单、仓储、运输与环境监控全链路数据贯通。',
+        tags: ['ERP', '电商ERP', 'AI应用', 'WMS', 'TMS', 'WCS', 'RCS', '3PL', '视频监控', '温湿度监控', '智能储存', '智能输送', '智能分拣', 'AGV应用'],
+        highlight: '实现药品入库、存储、养护、分拣、出库全流程可视化与可溯源。'
+      },
+      app: {
+        title: '应用架构 · 订单池到硬件执行全闭环',
+        desc: '3PL、ERP及电商ERP订单统一汇入智能订单池，TMS 与 WMS 双向实时交互，联动温湿度监控与 WCS 调度中枢，精准驱动底层设备。',
+        tags: ['订单池智能调度', 'TMS ⇄ WMS 双向协同', '温湿度实时监控', 'WCS 调度中枢', 'PLC 工业控制', 'RF 无线手持终端', 'DPS 电子标签', 'RFID 自动识别', 'RCS 机器人调度'],
+        highlight: '指令毫秒级下发至底层设备，保障高频零货拆零与整件出入库零差错。'
+      },
+      network: {
+        title: '网络架构 · 集团化高可用分布式部署',
+        desc: '采用防火墙安全隔离与交换机高速互联，配置主业务/移动/AI应用服务器及主备数据库、查询服务器集群负载均衡，支持云端或线下本地化部署。',
+        tags: ['服务器集群负载均衡', '云端部署 / 线下部署', '分布式事务处理', '集团化多业态管理', '生产企业', '批发企业', '连锁企业', '门诊中医馆', '医药第三方物流企业'],
+        highlight: '全面兼容 PC、手机、iPad 多终端移动办公与现场作业。'
+      }
+    };
+
+    // 3. 五大现代物流储存方式数据（基于画册第7-10页）
+    const storageModes = [
+      {
+        name: '堆垛机立库',
+        badge: '高层合理化 · 整件自动化',
+        desc: '由高层立体货架、巷道式堆垛起重机（堆垛机）、出入库工作站台、AGV搬运设备及调度控制系统（WCS/WMS）协同作业，实现立体仓库高层合理化与存取全自动化。',
+        benefits: ['大幅提高仓库空间利用率与周转效率', '快速完成整件药品自动化出入库作业', '适配大型医药物流中心高标库区建设']
+      },
+      {
+        name: '四向车立库',
+        badge: '全向穿梭 · 极高空间利用率',
+        desc: '主要由四向穿梭车及对应密集货架系统组成，配合提升机、输送线可实现前后、左右、上下全向移动运送，直达任意选定货位，实现全自动化存取。',
+        benefits: ['运作空间更大、自动化程度更高', '支持多车同层/跨层调度，灵活扩展产能', '适用于医药生产企业、经营企业及3PL仓库']
+      },
+      {
+        name: '高架库',
+        badge: '多层横梁货架 · 举高式AGV',
+        desc: '主要通过多层横梁式货架存储整件货物，配合举高式 AGV 叉车进行激光自动寻址与高位自动储存，可根据仓库净高灵活配置货架层数。',
+        benefits: ['大幅度增加货物存储高度，减少占地面积', '改造成本适中，投资回报周期短', '精准自动寻址，降低高空叉车作业安全风险']
+      },
+      {
+        name: '平面库',
+        badge: 'AGV小车 / 液压地牛叉车',
+        desc: '托盘存储整件货物，通过潜伏式 AGV 小车或 AGV 地牛叉车自动寻址储存。地牛叉车采用液压顶升方式，车身小巧、运载能力强，可在较窄通道内轻松行驶。',
+        benefits: ['原地自旋转，对转弯通道要求极低', '稳定搬运大输液等较重药品货物', '无需大规模改造库房地面，落地周期快']
+      },
+      {
+        name: '零货作业模式',
+        badge: '批零一体与医药电商拆零分拣',
+        desc: '针对医药批零一体及医药电商“SKU多、单量多、零货拣选频次高”特点，提供智能分波策略（一单一品/爆款单/一单多品/按单下播）、电子标签分播墙、动力输送线及螺旋提升机。',
+        benefits: ['最优拣货行数与最短拣货路径，快速下架', '直观复核分播单与“货找单”模式，杜绝错漏发', '连续式提升机、螺旋机实现高效跨楼层作业']
+      }
+    ];
+
+    // 4. 57家真实合作客户名录（完整提取自画册第18-19页）
+    const partnerClients = [
+      { name: '五六华药(海南)医药集团有限公司', cat: 'pharma' },
+      { name: '海南博鳌乐城先行港医院管理有限公司', cat: 'hospital' },
+      { name: '海南上裕医药', cat: 'supply' },
+      { name: '海南云联世康医药', cat: 'supply' },
+      { name: '海南成诺峰药业', cat: 'pharma' },
+      { name: '海南大兴安岭天草药业', cat: 'pharma' },
+      { name: '海南特盈健康产业', cat: 'hospital' },
+      { name: '海南辰冠医药', cat: 'supply' },
+      { name: '海南蜀中天策药业', cat: 'pharma' },
+      { name: '海南贞元药业', cat: 'pharma' },
+      { name: '海南达铸医药', cat: 'supply' },
+      { name: '海南鸿德医药', cat: 'supply' },
+      { name: '海南宏冠生物医药', cat: 'hospital' },
+      { name: '海南博容医药', cat: 'supply' },
+      { name: '海南君峰尚健医药', cat: 'supply' },
+      { name: '海南朗迪健康科技', cat: 'hospital' },
+      { name: '海南海正医学科技', cat: 'hospital' },
+      { name: '海南道群医药', cat: 'supply' },
+      { name: '海南福临医药', cat: 'supply' },
+      { name: '海南白医云医药', cat: 'supply' },
+      { name: '海南新耀医药', cat: 'supply' },
+      { name: '海南哈药医药', cat: 'pharma' },
+      { name: '海南蔺氏盛泰医药', cat: 'supply' },
+      { name: '海南伊奥尼医药', cat: 'supply' },
+      { name: '海南凯润药业', cat: 'pharma' },
+      { name: '海南众立康为医药', cat: 'supply' },
+      { name: '海南宏济堂医药', cat: 'pharma' },
+      { name: '海南普达康健医药', cat: 'supply' },
+      { name: '华北制药海南医药', cat: 'pharma' },
+      { name: '海南人福普克药业', cat: 'pharma' },
+      { name: '海南丰泰医药', cat: 'supply' },
+      { name: '海南医药投资', cat: 'supply' },
+      { name: '海南秋实医药科技有限公司', cat: 'supply' },
+      { name: '海南寿南山参业有限公司', cat: 'pharma' },
+      { name: '海南易行健药业有限公司', cat: 'pharma' },
+      { name: '海南玖枫医药有限公司', cat: 'supply' },
+      { name: '海南康健泰医药有限公司', cat: 'supply' },
+      { name: '海南修合堂医药科技有限公司', cat: 'supply' },
+      { name: '海南南药北草医药健康产业有限公司', cat: 'pharma' },
+      { name: '海南明耕医药贸易有限公司', cat: 'supply' },
+      { name: '海南名祥医药合伙企业(有限合伙)', cat: 'supply' },
+      { name: '众赢(海南)医药有限公司', cat: 'supply' },
+      { name: '海南方朗健康科技有限公司', cat: 'hospital' },
+      { name: '海南广海医药有限公司', cat: 'supply' },
+      { name: '海南昱维医药有限公司', cat: 'supply' },
+      { name: '海南博鳌乐城国际药械有限公司', cat: 'hospital' },
+      { name: '海口聚联供应链管理有限公司', cat: 'supply' },
+      { name: '海南珅诺基医药科技有限公司', cat: 'pharma' },
+      { name: '海南桐晖药业有限公司', cat: 'pharma' },
+      { name: '海南普生健康科技有限公司', cat: 'hospital' },
+      { name: '海南中泽金汇医药有限公司', cat: 'supply' },
+      { name: '海南益诺医药有限公司', cat: 'supply' },
+      { name: '海南海泰医疗科技有限公司', cat: 'hospital' },
+      { name: '海南愚水生物医药科技有限公司', cat: 'hospital' },
+      { name: '海南宝沣药业有限公司', cat: 'pharma' },
+      { name: '海南华佗医药有限公司', cat: 'supply' },
+      { name: '海南榕桉医药科技有限公司', cat: 'supply' }
+    ];
+
+    let showAllClients = false;
+    let activeClientCategory = 'all';
+    let selectedBizType = '医药批发';
+    let selectedZones = ['阴凉库'];
+    let selectedNeedType = '新版GSP与现代物流验收';
+
+    // 初始化页面
+    document.addEventListener('DOMContentLoaded', () => {
+      renderServices();
+      selectArch('system');
+      selectStorageMode(0);
+      renderClients();
+      const urlEl = document.getElementById('share-url-preview');
+      if (urlEl) urlEl.innerText = window.location.href;
+    });
+
+    // 渲染6大服务手风琴
+    function renderServices() {
+      const container = document.getElementById('services-accordion');
+      if (!container) return;
+      container.innerHTML = serviceItems.map((item, idx) => `
+        <div class="border border-slate-100 rounded-xl overflow-hidden bg-slate-50/70">
+          <button type="button" onclick="toggleServiceItem(${idx})" class="w-full px-3 py-2.5 flex items-center justify-between text-left hover:bg-slate-100/70 transition">
+            <div class="flex items-center space-x-2.5">
+              <span class="w-6 h-6 rounded-lg bg-medblue-900 text-white text-[11px] font-bold flex items-center justify-center shrink-0">${item.num}</span>
+              <div>
+                <div class="text-xs font-bold text-medblue-900">${item.title}</div>
+                <div class="text-[10px] text-slate-500">${item.subtitle}</div>
+              </div>
+            </div>
+            <i id="srv-icon-${idx}" class="fa-solid fa-chevron-down text-slate-400 text-xs transition-transform ${idx === 0 ? 'rotate-180 text-medteal-600' : ''}"></i>
+          </button>
+          <div id="srv-body-${idx}" class="${idx === 0 ? '' : 'hidden'} px-3.5 pb-3 pt-1 text-[11px] text-slate-600 leading-relaxed border-t border-slate-200/50 bg-white">
+            ${item.detail}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleServiceItem(idx) {
+      const body = document.getElementById(`srv-body-${idx}`);
+      const icon = document.getElementById(`srv-icon-${idx}`);
+      const isHidden = body.classList.contains('hidden');
+      body.classList.toggle('hidden');
+      if (isHidden) {
+        icon.classList.add('rotate-180', 'text-medteal-600');
+      } else {
+        icon.classList.remove('rotate-180', 'text-medteal-600');
+      }
+    }
+
+    // 切换三大数智化技术架构
+    function selectArch(key) {
+      document.querySelectorAll('.arch-tab').forEach(btn => {
+        btn.classList.remove('bg-medblue-900', 'text-white', 'font-bold', 'shadow-sm');
+        btn.classList.add('text-slate-600', 'font-medium');
+      });
+      const activeBtn = document.getElementById(`arch-btn-${key}`);
+      activeBtn.classList.add('bg-medblue-900', 'text-white', 'font-bold', 'shadow-sm');
+      activeBtn.classList.remove('text-slate-600', 'font-medium');
+
+      const data = archData[key];
+      const panel = document.getElementById('arch-content-panel');
+      panel.innerHTML = `
+        <h4 class="text-xs font-bold text-medblue-900 mb-1.5">${data.title}</h4>
+        <p class="text-[11px] text-slate-600 leading-relaxed mb-2.5">${data.desc}</p>
+        <div class="flex flex-wrap gap-1.5 mb-2.5">
+          ${data.tags.map(t => `<span class="px-2 py-0.5 bg-white border border-slate-200 rounded-md text-[10px] font-medium text-slate-700">${t}</span>`).join('')}
+        </div>
+        <div class="text-[11px] font-semibold text-medteal-700 bg-medteal-50 px-2.5 py-1.5 rounded-lg flex items-center space-x-1.5">
+          <i class="fa-solid fa-circle-check text-medteal-600"></i>
+          <span>${data.highlight}</span>
+        </div>
+      `;
+    }
+
+    // 切换五大储存模式
+    function selectStorageMode(idx) {
+      const chips = document.querySelectorAll('.storage-chip');
+      chips.forEach((chip, i) => {
+        if (i === idx) {
+          chip.classList.add('bg-medblue-900', 'text-white', 'font-semibold');
+          chip.classList.remove('bg-slate-100', 'text-slate-600', 'font-medium');
+        } else {
+          chip.classList.remove('bg-medblue-900', 'text-white', 'font-semibold');
+          chip.classList.add('bg-slate-100', 'text-slate-600', 'font-medium');
+        }
+      });
+
+      const mode = storageModes[idx];
+      const card = document.getElementById('storage-detail-card');
+      card.innerHTML = `
+        <div class="flex items-center justify-between mb-1.5">
+          <h4 class="text-sm font-bold text-medblue-900">${mode.name}</h4>
+          <span class="text-[10px] font-semibold bg-medteal-600 text-white px-2 py-0.5 rounded-full">${mode.badge}</span>
+        </div>
+        <p class="text-xs text-slate-600 leading-relaxed mb-2.5">${mode.desc}</p>
+        <div class="space-y-1">
+          ${mode.benefits.map(b => `
+            <div class="flex items-center space-x-1.5 text-[11px] text-slate-700 font-medium">
+              <i class="fa-solid fa-check text-medteal-600 text-[10px]"></i>
+              <span>${b}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    // 行业标签筛选与客户搜索
+    function setClientCategory(cat) {
+      activeClientCategory = cat;
+      document.querySelectorAll('.cat-chip').forEach(btn => {
+        btn.classList.remove('bg-medblue-900', 'text-white', 'font-semibold');
+        btn.classList.add('bg-slate-100', 'text-slate-600', 'font-medium');
+      });
+      const activeBtn = document.getElementById(`cat-btn-${cat}`);
+      activeBtn.classList.add('bg-medblue-900', 'text-white', 'font-semibold');
+      activeBtn.classList.remove('bg-slate-100', 'text-slate-600', 'font-medium');
+      renderClients();
+    }
+
+    function renderClients() {
+      const filterText = (document.getElementById('client-search-input')?.value || '').trim().toLowerCase();
+      const grid = document.getElementById('client-list-grid');
+
+      const filtered = partnerClients.filter(item => {
+        const matchCat = activeClientCategory === 'all' || item.cat === activeClientCategory;
+        const matchText = item.name.toLowerCase().includes(filterText);
+        return matchCat && matchText;
+      });
+
+      const isFiltering = activeClientCategory !== 'all' || filterText !== '';
+      const visibleList = (showAllClients || isFiltering) ? filtered : filtered.slice(0, 12);
+
+      if (visibleList.length === 0) {
+        grid.innerHTML = `<div class="col-span-2 text-center py-4 text-xs text-slate-400">未找到匹配的客户名称，欢迎致电 13711100537 获取更多案例详情</div>`;
+        return;
+      }
+
+      grid.innerHTML = visibleList.map((item, idx) => `
+        <div class="bg-slate-50 hover:bg-medteal-50/60 border border-slate-100 rounded-xl px-2.5 py-2 flex items-center space-x-2 transition">
+          <span class="w-4 h-4 rounded-full bg-medblue-900/10 text-medblue-900 text-[9px] font-bold flex items-center justify-center shrink-0">
+            ${idx + 1}
+          </span>
+          <span class="text-[11px] font-medium text-slate-700 truncate" title="${item.name}">${item.name}</span>
+        </div>
+      `).join('');
+
+      const toggleBtn = document.getElementById('toggle-clients-btn');
+      if (isFiltering) {
+        toggleBtn.classList.add('hidden');
+      } else {
+        toggleBtn.classList.remove('hidden');
+      }
+    }
+
+    function filterClients() {
+      renderClients();
+    }
+
+    function toggleShowAllClients() {
+      showAllClients = !showAllClients;
+      const btn = document.getElementById('toggle-clients-btn');
+      btn.innerHTML = showAllClients
+        ? `收起部分合作名录 <i class="fa-solid fa-chevron-up ml-1 text-[10px]"></i>`
+        : `展开查看全部 57 家合作客户名录 <i class="fa-solid fa-chevron-down ml-1 text-[10px]"></i>`;
+      renderClients();
+    }
+
+    // 快捷导航滚动
+    function switchMainTab(secKey) {
+      document.querySelectorAll('.nav-pill').forEach(p => {
+        p.classList.remove('bg-medblue-900', 'text-white', 'font-semibold');
+        p.classList.add('text-slate-600', 'font-medium');
+      });
+      const activePill = document.getElementById(`tab-btn-${secKey}`);
+      activePill.classList.add('bg-medblue-900', 'text-white', 'font-semibold');
+      activePill.classList.remove('text-slate-600', 'font-medium');
+
+      scrollToSection(`sec-${secKey}`);
+    }
+
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        const yOffset = -108;
+        const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+
+    // 仓库合规升级评估表单交互
+    function selectOption(btn, group, value) {
+      const parent = btn.parentElement;
+      parent.querySelectorAll('.opt-btn').forEach(b => {
+        b.classList.remove('bg-medblue-900', 'text-white', 'border-medblue-900', 'font-semibold');
+        b.classList.add('bg-white', 'text-slate-600', 'border-slate-200', 'font-medium');
+      });
+      btn.classList.add('bg-medblue-900', 'text-white', 'border-medblue-900', 'font-semibold');
+      btn.classList.remove('bg-white', 'text-slate-600', 'border-slate-200', 'font-medium');
+
+      if (group === 'bizType') selectedBizType = value;
+      if (group === 'needType') selectedNeedType = value;
+    }
+
+    function toggleZoneOption(btn, zoneName) {
+      const idx = selectedZones.indexOf(zoneName);
+      if (idx > -1) {
+        if (selectedZones.length === 1) {
+          showToast('请至少保留一个库区类型');
+          return;
+        }
+        selectedZones.splice(idx, 1);
+        btn.classList.remove('bg-medteal-600', 'text-white', 'border-medteal-600', 'font-semibold');
+        btn.classList.add('bg-white', 'text-slate-600', 'border-slate-200', 'font-medium');
+        btn.innerText = zoneName;
+      } else {
+        selectedZones.push(zoneName);
+        btn.classList.add('bg-medteal-600', 'text-white', 'border-medteal-600', 'font-semibold');
+        btn.classList.remove('bg-white', 'text-slate-600', 'border-slate-200', 'font-medium');
+        btn.innerText = `✓ ${zoneName}`;
+      }
+    }
+
+    function handleLeadSubmit(e) {
+      e.preventDefault();
+      const company = document.getElementById('input-company').value.trim();
+      const phone = document.getElementById('input-phone').value.trim();
+      const zoneStr = selectedZones.join('、');
+
+      let advice = '';
+      if (selectedBizType === '医院及医药电商' || selectedBizType === '连锁总部') {
+        advice = `针对「${zoneStr}」多SKU高频拆零场景，建议配置「WMS智能分波系统 + DPS电子标签分播墙 + 动力输送线/螺旋提升机」，并开展三大系统数据一致性与温湿度监测系统合规验证。`;
+      } else if (selectedBizType === '医药生产' || selectedBizType === '第三方医药物流3PL') {
+        advice = `针对「${zoneStr}」整件高密度存储需求，建议采用「四向车立库 / 堆垛机立库 + AGV自动对接」方案，搭配集团化分布式服务器集群与全套GSP计算机化系统验证。`;
+      } else {
+        advice = `针对「${zoneStr}」现代物流升级，建议开展库区保温密闭与动线重塑，部署「ERP + WMS + TMS + WCS 一体化中枢」，同步提供新版GSP认证咨询与八大验证陪跑服务。`;
+      }
+
+      const prefix = company ? `【${company}】` : '贵司';
+      const contactNote = phone ? `（预留联系方式：${phone}，技术顾问将尽快与您对接）` : '';
+      const summary = `${prefix}（${selectedBizType} · ${zoneStr} · ${selectedNeedType}）初步配置建议：${advice}${contactNote}`;
+
+      document.getElementById('diagnosis-text').innerText = summary;
+      document.getElementById('diagnosis-result').classList.remove('hidden');
+      showToast('专属初步配置建议已生成');
+    }
+
+    function copyDiagnosisSummary() {
+      const text = document.getElementById('diagnosis-text').innerText;
+      copyText(text, '配置建议已复制，可直接打开微信发送给顾问（13711100537）');
+    }
+
+    // 微信右上角转发引导与官方名片弹窗控制
+    function openForwardGuideModal() {
+      document.getElementById('forward-guide-modal').classList.remove('hidden');
+    }
+    function closeForwardGuideModal() {
+      document.getElementById('forward-guide-modal').classList.add('hidden');
+    }
+    function openWechatCardModal() {
+      document.getElementById('wechat-modal').classList.remove('hidden');
+    }
+    function closeWechatCardModal() {
+      document.getElementById('wechat-modal').classList.add('hidden');
+    }
+
+    function copyOfficialLink() {
+      copyText(`泉州君宏物联科技有限公司｜医药现代化物流信息化与GSP智慧仓储解决方案：${window.location.href}`, '官方微官网链接已复制，可直接发送给微信好友');
+    }
+
+    // 通用剪贴板复制
+    function copyText(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('请长按文本手动复制');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Toast 提示框
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-box');
+      document.getElementById('toast-msg').innerText = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+  </script>
+</body>
+</html>
